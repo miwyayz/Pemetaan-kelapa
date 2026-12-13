@@ -1,0 +1,8 @@
+streamlit>=1.40
+numpy
+pandas
+scipy
+matplotlib
+joblib
+rasterio
+scikit-learn==1.6.1
