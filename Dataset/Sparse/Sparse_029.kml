@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Sparse_029.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Placemark>
+		<name>Sparse_029</name>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						122.5278376890437,-5.316595897327947,0 122.5279241073605,-5.316673728968764,0 122.5279259199168,-5.316683464400999,0 122.5279252802054,-5.31670172466058,0 122.5279244828929,-5.316719666253328,0 122.527924404305,-5.316739313602737,0 122.5279208856745,-5.316759633826861,0 122.5279160308668,-5.316776274527292,0 122.5279159850747,-5.316795503623732,0 122.527914483685,-5.316811006630131,0 122.5279122970616,-5.316824673807823,0 122.5279128547672,-5.316835751651133,0 122.5279119959158,-5.316852688404103,0 122.5279108837939,-5.316864075199431,0 122.5279061903931,-5.316861513118877,0 122.5279035378759,-5.316854730909552,0 122.5279022174102,-5.316851340411264,0 122.5281612077352,-5.316968701074,0 122.5281554387674,-5.317016823440712,0 122.5284222567309,-5.317113689292842,0 122.5285541358095,-5.316896668778106,0 122.5284577408096,-5.31683976446857,0 122.5286584889619,-5.31645928563463,0 122.5280029845934,-5.316201790801117,0 122.5278376890437,-5.316595897327947,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Placemark>
+</Document>
+</kml>
