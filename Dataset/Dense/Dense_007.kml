@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Dense_007.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Placemark>
+		<name>Dense_007</name>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						122.4787699966967,-5.309631576939992,0 122.4788088901711,-5.309783008659671,0 122.4789320444172,-5.309931849096413,0 122.4789617347008,-5.309988876386302,0 122.4789602895085,-5.309999206939316,0 122.4789577716326,-5.310024902281842,0 122.4789530648052,-5.310048158774132,0 122.4789518679835,-5.310060957312586,0 122.4789489466342,-5.31007879884972,0 122.4789454962026,-5.310088980126114,0 122.4794342339426,-5.310893009151609,0 122.4794592855753,-5.310950928840423,0 122.4795107737038,-5.310912181179731,0 122.4794705925879,-5.310546466216906,0 122.4794816796177,-5.310399831293907,0 122.4794135515918,-5.310282633715573,0 122.4793490511631,-5.310063055473305,0 122.479359003739,-5.309839203272746,0 122.4793183959341,-5.309524237961318,0 122.479250704765,-5.30920591032864,0 122.4791310920182,-5.309124645412443,0 122.4787699966967,-5.309631576939992,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Placemark>
+</Document>
+</kml>

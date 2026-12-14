@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Dense_011.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Placemark>
+		<name>Dense_011</name>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						122.6619294936474,-3.910392228984117,0 122.661940399125,-3.910514752981108,0 122.6619261622761,-3.910519520952745,0 122.6619164138443,-3.910526586627442,0 122.6619064308546,-3.910531307429011,0 122.6618962007299,-3.910533695934709,0 122.6618859805284,-3.910536082392422,0 122.6618802345115,-3.910540760449011,0 122.6618697597434,-3.910540822751666,0 122.6618634756947,-3.910540860255449,0 122.661855379961,-3.910543227069313,0 122.6618428194671,-3.910543301567629,0 122.6618323532069,-3.910543362089607,0 122.6618245731031,-3.910548038749933,0 122.6618212825027,-3.910554988519359,0 122.6618227630492,-3.910566490435644,0 122.6618242373235,-3.910577942948102,0 122.6618295635891,-3.910587045820899,0 122.6618327997304,-3.910596129579454,0 122.6618398766436,-3.910602897888764,0 122.6618451511238,-3.910611920638567,0 122.6618501498365,-3.910618693707779,0 122.6618574805327,-3.910627695721857,0 122.6618665692152,-3.910634417623846,0 122.6618768758522,-3.910634391251751,0 122.6618871830325,-3.91063436493359,0 122.6618956938651,-3.910636588054357,0 122.6619044584895,-3.91064104933358,0 122.6619067770156,-3.910643282379951,0 122.6619646130907,-3.910816150369312,0 122.6621660371095,-3.910877786187866,0 122.6623111251738,-3.91076254342626,0 122.6625717377908,-3.910728821441129,0 122.6624042495211,-3.91013143022372,0 122.6619294936474,-3.910392228984117,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Placemark>
+</Document>
+</kml>
