@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Noncoco_006.kml</name>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+	</Style>
+	<Placemark>
+		<name>Noncoco_006</name>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<Polygon>
+			<tessellate>1</tessellate>
+			<outerBoundaryIs>
+				<LinearRing>
+					<coordinates>
+						122.4469761443863,-3.847379996376317,0 122.4471511367785,-3.848208578002775,0 122.4472064038447,-3.848182287897689,0 122.4472864805833,-3.848129377013671,0 122.4473804665206,-3.848076061177902,0 122.447445026767,-3.848040348703476,0 122.4475229919114,-3.847995749077703,0 122.447597802155,-3.847968969630978,0 122.4476642803976,-3.847951128235312,0 122.4477307109958,-3.847928711902272,0 122.4477794835575,-3.847910717019414,0 122.4478243293294,-3.847906335788644,0 122.4478598938728,-3.847892806315115,0 122.4478912859599,-3.84788836509179,0 122.4479183154829,-3.847888468143783,0 122.4479362095986,-3.847883973627963,0 122.4479810402764,-3.847875012564171,0 122.4480125900833,-3.847875133462012,0 122.4475763343447,-3.847254650520643,0 122.4469761443863,-3.847379996376317,0 
+					</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	</Placemark>
+</Document>
+</kml>
