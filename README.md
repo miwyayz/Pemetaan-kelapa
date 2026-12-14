@@ -46,7 +46,7 @@ Indeks CVI mengacu pada paper di bagian [Acuan](#acuan):
 |    ├── confusion_matrix_RF_SVM.png
 |    ├── kepentingan_fitur.png
 |    ├── luas_kelapa_per_kabupaten.csv
-|   └── perbandingan_metode.csv                     
+|    └── perbandingan_metode.csv                     
 ├── .streamlit/
 |   └──config.toml      
 └── requirements.txt
